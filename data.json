@@ -1,9 +1,9 @@
 {
  "status": {
-  "brief": "SFL Americas 已决出冠军：巴西 2GAME 70-20 击败 Bandits，晋级 3 月世界锦标赛（与 EMEAA 冠军 Red Dunes 同行）；SFL JAPAN Division S 第 8 节 11/13（五）18:40 起。",
+  "brief": "未来 7 天内没有 SF6 大型赛事；SFL JAPAN 下一节为 Division F 第 8 节 11/27（五）18:40，之后 12/1 起 Division S 第 9 节。",
   "ccNote": "名额来自 8 场 Premier 冠军、Premier 积分榜、25 个 World Warrior 赛区决赛，以及 Capcom Cup 12、SFL 世界赛和 EWC 冠军。这里只列已公开确认的名额，积分和赛区名额会在赛季末陆续补齐。",
   "ewc": {
-   "checked": "2026-11-12",
+   "checked": "2026-11-16",
    "edition": "EWC 2027",
    "emptyNote": "还没有选手获得 EWC 2027 名额。CPT 2027 赛季规则和 Road to EWC 预选赛公布后，名额会在这里逐一列出。",
    "facts": [
@@ -89,8 +89,12 @@
    ],
    "slotsTotal": null
   },
-  "lastUpdated": "2026-11-12 09:10",
+  "lastUpdated": "2026-11-16 09:00",
   "log": [
+   {
+    "date": "2026-11-16",
+    "text": "无重大变化，已核对 EWC 2027（SF6 日期仍未公布，整体报道为 7/16–8/1）、World Warrior 区域决赛（暂无新冠军）、Tifa（仍为 2027 年初）与平衡调整（无官方日期）。SFL JAPAN Division S 第 6–8 节、Division F 第 4–7 节结果仍未检到（官方站和 Liquipedia 在本次运行中无法访问）。"
+   },
    {
     "date": "2026-11-12",
     "text": "SFL Americas 帕萨迪纳决赛：2GAME 70-20 击败 Bandits 夺冠，晋级 SFL 世界锦标赛（3/12、3/14 东京两国国技馆）。SFL JAPAN Division S 第 6、7 节与 Division F 第 4–7 节结果暂未检到（官方站无法访问）；EWC 2027 SF6 日期仍未公布，Tifa 仍为 2027 年初，平衡调整无官方日期。"
@@ -233,7 +237,7 @@
     "name": "Tifa",
     "note": "Year 4 第 3 位角色，官方公布为 2027 年初上线（具体日期待公布）；Arjun 已于 10/13 上线"
    },
-   "checked": "2026-11-12"
+   "checked": "2026-11-16"
   },
   "totalSlots": 48
  },
@@ -618,8 +622,8 @@
     {
      "date": "2026-11-09",
      "name": "Americas 决赛 · 帕萨迪纳（当地 11/8）",
-     "time": "11:30 左右",
-     "tentative": true
+     "tentative": true,
+     "time": "11:30 左右"
     }
    ],
    "start": "2026-10-24",
@@ -628,9 +632,9 @@
    "watch": [
     {
      "key": true,
+     "tentative": true,
      "what": "SFL 世界锦标赛（与 Capcom Cup 13 同期，东京两国国技馆）",
-     "when": "3/12（五）、3/14（日）",
-     "tentative": true
+     "when": "3/12（五）、3/14（日）"
     }
    ],
    "watchNote": "两个赛区季后赛均已结束；世界锦标赛日期来自官方赛区战报，具体时段待公布。"

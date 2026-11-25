@@ -1,9 +1,9 @@
 {
  "status": {
-  "brief": "未来 7 天内没有 SF6 大型赛事；SFL JAPAN 下一节为 Division F 第 8 节 11/27（五）18:40，之后 12/1 起 Division S 第 9 节。",
+  "brief": "明天 11/27（五）18:40 SFL JAPAN Division F 第 8 节开赛，12/1（二）起 Division S 第 9 节；World Warrior Middle East 赛区冠军 AngryBird 获 Capcom Cup 13 名额。",
   "ccNote": "名额来自 8 场 Premier 冠军、Premier 积分榜、25 个 World Warrior 赛区决赛，以及 Capcom Cup 12、SFL 世界赛和 EWC 冠军。这里只列已公开确认的名额，积分和赛区名额会在赛季末陆续补齐。",
   "ewc": {
-   "checked": "2026-11-23",
+   "checked": "2026-11-26",
    "edition": "EWC 2027",
    "emptyNote": "还没有选手获得 EWC 2027 名额。CPT 2027 赛季规则和 Road to EWC 预选赛公布后，名额会在这里逐一列出。",
    "facts": [
@@ -89,8 +89,12 @@
    ],
    "slotsTotal": null
   },
-  "lastUpdated": "2026-11-23 08:50",
+  "lastUpdated": "2026-11-26 09:00",
   "log": [
+   {
+    "date": "2026-11-26",
+    "text": "World Warrior Middle East 赛区决赛：AngryBird（Amjad Al-Shalabi）夺冠并获 Capcom Cup 13 名额，Capcom Cup 13 已确认名额增至 13 个（来源 Arab News，具体比赛日期与比分未检到）。SFL JAPAN Division S 第 5 节（10/23）已有官方战报，但 S 第 7、8 节与 F 第 4–7 节结果仍未检到（部分站点无法访问）。已核对 EWC 2027（SF6 日期与 CPT 2027 规则仍未公布）、Tifa（仍为 2027 年初）与平衡调整（无官方日期）。"
+   },
    {
     "date": "2026-11-23",
     "text": "无重大变化，已核对 SFL JAPAN、EWC 2027（SF6 日期与 CPT 2027 规则仍未公布）、World Warrior 区域决赛（暂无新冠军）、Tifa（仍为 2027 年初）与平衡调整（无官方日期）。SFL JAPAN Division S 第 7、8 节与 Division F 第 4–7 节结果仍未检到（官方站无法访问）。"
@@ -232,6 +236,10 @@
    {
     "player": "Dual Kevin",
     "via": "EVO France 2026 冠军"
+   },
+   {
+    "player": "AngryBird",
+    "via": "World Warrior Middle East 赛区冠军（据 Arab News 报道）"
    }
   ],
   "roadmap": {
@@ -245,7 +253,7 @@
     "name": "Tifa",
     "note": "Year 4 第 3 位角色，官方公布为 2027 年初上线（具体日期待公布）；Arjun 已于 10/13 上线"
    },
-   "checked": "2026-11-23"
+   "checked": "2026-11-26"
   },
   "totalSlots": 48
  },
@@ -356,7 +364,7 @@
    "end": "2026-12-13",
    "kind": "online",
    "name": "CPT World Warrior 区域决赛",
-   "note": "Asia South 赛区已决出冠军 BD|Si Anik（Mai/Ryu）；其余 24 个赛区决赛分批于 10/17–12/13 进行，日本赛区 12/13 收官。",
+   "note": "Asia South 赛区冠军 BD|Si Anik（Mai/Ryu）、Middle East 赛区冠军 AngryBird 已获 Capcom Cup 13 名额；其余赛区决赛分批于 10/17–12/13 进行，日本赛区 12/13 收官。",
    "preview": "每个赛区冠军获得 Capcom Cup 13 名额",
    "series": true,
    "stages": [

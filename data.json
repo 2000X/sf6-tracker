@@ -1,9 +1,9 @@
 {
  "status": {
-  "brief": "明天 11/27（五）18:40 SFL JAPAN Division F 第 8 节开赛，12/1（二）起 Division S 第 9 节；World Warrior Middle East 赛区冠军 AngryBird 获 Capcom Cup 13 名额。",
+  "brief": "明天 12/1（二）18:40 SFL JAPAN Division S 第 9 节，12/4（五）F 第 9 节；12/13（日）World Warrior 日本赛区决赛收官。",
   "ccNote": "名额来自 8 场 Premier 冠军、Premier 积分榜、25 个 World Warrior 赛区决赛，以及 Capcom Cup 12、SFL 世界赛和 EWC 冠军。这里只列已公开确认的名额，积分和赛区名额会在赛季末陆续补齐。",
   "ewc": {
-   "checked": "2026-11-26",
+   "checked": "2026-11-30",
    "edition": "EWC 2027",
    "emptyNote": "还没有选手获得 EWC 2027 名额。CPT 2027 赛季规则和 Road to EWC 预选赛公布后，名额会在这里逐一列出。",
    "facts": [
@@ -89,8 +89,12 @@
    ],
    "slotsTotal": null
   },
-  "lastUpdated": "2026-11-26 09:00",
+  "lastUpdated": "2026-11-30 09:00",
   "log": [
+   {
+    "date": "2026-11-30",
+    "text": "无重大变化，已核对 SFL JAPAN（F 第 8 节 11/27 结果暂未检到，下一节 S 第 9 节 12/1）、World Warrior 区域决赛（暂无新冠军）、EWC 2027（SF6 日期与 CPT 2027 规则仍未公布）、Tifa（仍为 2027 年初）与平衡调整（无官方日期）。"
+   },
    {
     "date": "2026-11-26",
     "text": "World Warrior Middle East 赛区决赛：AngryBird（Amjad Al-Shalabi）夺冠并获 Capcom Cup 13 名额，Capcom Cup 13 已确认名额增至 13 个（来源 Arab News，具体比赛日期与比分未检到）。SFL JAPAN Division S 第 5 节（10/23）已有官方战报，但 S 第 7、8 节与 F 第 4–7 节结果仍未检到（部分站点无法访问）。已核对 EWC 2027（SF6 日期与 CPT 2027 规则仍未公布）、Tifa（仍为 2027 年初）与平衡调整（无官方日期）。"
@@ -253,7 +257,7 @@
     "name": "Tifa",
     "note": "Year 4 第 3 位角色，官方公布为 2027 年初上线（具体日期待公布）；Arjun 已于 10/13 上线"
    },
-   "checked": "2026-11-26"
+   "checked": "2026-11-30"
   },
   "totalSlots": 48
  },

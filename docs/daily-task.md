@@ -44,7 +44,7 @@
    - 赛段改期或新公布（如季后赛、总决赛日期）时同步改 stages；系列赛的 watch 只写最近一两个赛段和最值得看的一项（key）。
    页面会按日期自动判断「即将开始/进行中/已结束」，结束但没有 champion 的会显示「结果待更新」；已结束赛事的 watch 不会显示，可保留。
 2. 文档 `meta/status`：
-   lastUpdated（"YYYY-MM-DD HH:MM"，日本时间）, brief（今日要点，1–2 句中文）, ccNote, totalSlots(48), qualified（数组，{player, via, tbd?}，Capcom Cup 13 已确认名额；未确认的用 tbd:true）, log（数组，{date, text}，最新在最前，最多保留 30 条；页面只显示最近 3 条，其余折叠）, roadmap（见下）。
+   lastUpdated（"YYYY-MM-DD HH:MM"，日本时间）, brief（今日要点，1–2 句中文）, ccNote, totalSlots(48), qualified（数组，{player, via, group, tbd?}，Capcom Cup 13 已确认名额；group 为「直邀 / Premier 赛事 / 全球积分榜 / World Warrior 赛区」之一，页面按 group 分组显示；未确认的用 tbd:true）, log（数组，{date, text}，最新在最前，最多保留 30 条；页面只显示最近 3 条，其余折叠）, roadmap（见下）。
    roadmap：{character, balance, checked}，显示在页面顶部「下一站」卡片下方。
    - character：官方已公布的下一位 DLC 追加角色 {name, date, note, link}。name 用英文原名；date 是官方公布的上线日期（YYYY-MM-DD，按日本时间；抢先体验和正式上线不同日时写正式上线日，在 note 里说明），未公布具体日期时 date 设为 null，页面只显示角色名；note 一句中文（如 "Year 4 第 2 位角色"）；link 用 Capcom 官方公告。该角色上线后换成下一位已公布的角色，还没公布下一位时整个删掉（写 {"__delete__": true}）。
    - balance：下一次平衡性/版本调整 {name?, date, note, link}。只有官方公布了具体实装日期才写 date，否则 date 为 null（页面不显示这一项）；name 可写如 "Season 4 中期调整"；note 写调整范围或一句说明；link 用官方公告或 Buckler's Boot Camp 的调整说明。
@@ -57,7 +57,7 @@
    - 上次运行以来（最近 5 天内）结束或正在进行的 SF6 大型赛事结果（CPT Premier、EVO 系列、EWC、Red Bull Kumite、Topanga、SFL、各大 Tier 1 线下赛），冠亚军、使用角色、决赛比分、参赛人数。
    - SFL JAPAN（日本联赛，Division S / F）：最近几节的结果和两组积分排名，写进 sfl-japan-2026 的 note（各组领先队伍）；季后赛、总决赛的日期/会场公布或变动时更新 stages（官方确认后去掉 tentative）。来源优先 sf.esports.capcom.com/sfl/、esports-world.jp、sf6freak.com。
    - 未来 3 个月内赛事的官方赛程/直播时间表（SF6 预选、Top 8 的开始时间和时区），换算成日本时间写入 watch；日期/地点变动；新公布的大型赛事（新加入的赛事同样要写 watch）。
-   - Capcom Cup 13 新确认的名额（Premier 冠军、名额顺延、Premier 积分榜名额、World Warrior 区域决赛冠军、SFL 世界赛相关）。
+   - Capcom Cup 13 名额：**每次都先读 Liquipedia 的参赛名单**，不要只靠搜索新闻。用 WebFetch 或 curl 读 https://liquipedia.net/fighters/Capcom_Cup/13?action=raw （原始 wikitext），找 `==Participants==` 下各 `ParticipantSection`（Capcom Cup 12 冠军、SFL 世界锦标赛冠军队、Premier、EWC 冠军、Global Leaderboard、World Warrior Circuit），与 qualified 逐人比对，缺的补上。World Warrior 选手对应哪个赛区：读 https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/<赛区路径>/Regional_Final/Bracket?action=raw 的决赛对阵（注意败者组上来的选手会打重置局）。Liquipedia 打不开时再用搜索兜底，并在 log 里写明「Liquipedia 无法访问」。
    - EWC 2027（Esports World Cup）SF6 项目的日程、名额规则和新获得名额的选手，更新 meta/status.ewc（字段与维护规则见仓库的 CLAUDE.md 和 docs/data-schema.md）。
    - 街霸6 官方公布的下一位追加角色和下次版本/平衡调整日期（来源优先 streetfighter.com、Capcom 官方 Steam/X 公告、Buckler's Boot Camp、eventhubs、gematsu），更新 roadmap；传闻和泄露不写。
    来源优先：sf.esports.capcom.com、liquipedia.net/fighters、start.gg、evo.gg、eventhubs、shacknews、esports.gg。只写有来源支持的事实，不确定的内容标成待确认/预估或不写。

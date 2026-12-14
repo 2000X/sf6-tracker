@@ -32,3 +32,11 @@
 ## 页面文件
 
 定时任务只改 `data.json`，不要改 `index.html` 和 `src/artifact.html`。
+
+## Capcom Cup 名额（`meta/status.qualified`）
+
+2026-12-14 新增。此前定时任务只靠搜索新闻找名额，World Warrior 赛区冠军和积分榜名额大量漏检（12/14 时页面只有 13/48，实际已 48/48 全部确定）。
+
+- 每次更新都先读 Liquipedia 参赛名单：`https://liquipedia.net/fighters/Capcom_Cup/13?action=raw`，按 `ParticipantSection` 逐人核对，缺的补上。
+- 每项写 `group`（`直邀` / `Premier 赛事` / `全球积分榜` / `World Warrior 赛区`），按这个顺序排列；World Warrior 的 `via` 写成「X 赛区决赛冠军（M/D）」。
+- 下一届（Capcom Cup 14 / CPT 2027）开始后，把 URL 换成 `Capcom_Cup/14`。

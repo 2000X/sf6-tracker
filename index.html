@@ -126,6 +126,9 @@ h2 .en{font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:
 .q .p{font-weight:800}
 .q .via{font-size:12px;color:var(--muted)}
 .q.tbd .p{color:var(--muted);font-weight:600}
+.qgroup{grid-column:1/-1;display:flex;align-items:baseline;gap:8px;margin-top:10px;padding-bottom:4px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.qgroup:first-child{margin-top:0}
+.qgroup b{color:var(--ink);font-weight:600;letter-spacing:.02em}
 
 .watch{display:flex;flex-direction:column;gap:4px;margin-top:4px;padding:8px 10px;border-radius:8px;background:var(--cobalt-soft);max-width:60ch}
 .watch .wl{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--cobalt)}
@@ -516,7 +519,13 @@ footer a{color:var(--muted)}
     $("#ccBar").style.width = Math.min(100, confirmed/total*100) + "%";
     $("#ccNote").textContent = status.ccNote || "";
     const g = $("#ccList"); g.replaceChildren();
-    q.forEach(x=>{ const c=el("div","q"+(x.tbd?" tbd":"")); c.append(el("div","p",x.player), el("div","via",x.via||"")); g.append(c); });
+    const card = x=>{ const c=el("div","q"+(x.tbd?" tbd":"")); c.append(el("div","p",x.player), el("div","via",x.via||"")); return c; };
+    const groups = [];
+    q.forEach(x=>{ const k=x.group||""; let G=groups.find(G=>G.k===k); if(!G){ G={k,items:[]}; groups.push(G); } G.items.push(x); });
+    groups.forEach(G=>{
+      if (G.k || groups.length>1){ const h=el("div","qgroup"); h.append(el("b",null,G.k||"其他"), el("span",null,G.items.filter(x=>!x.tbd).length+" 人")); g.append(h); }
+      G.items.forEach(x=>g.append(card(x)));
+    });
 
     renderEwc(status.ewc);
 

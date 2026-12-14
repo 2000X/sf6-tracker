@@ -67,7 +67,7 @@
 | `brief` | 今日要点，1–2 句 |
 | `ccNote` | Capcom Cup 13 名额构成说明 |
 | `totalSlots` | 名额总数，48 |
-| `qualified` | 数组 `{player, via, tbd?}`，`tbd: true` 为待确认名额 |
+| `qualified` | 数组 `{player, via, group?, tbd?}`，`tbd: true` 为待确认名额；`group` 为分组名（`直邀` / `Premier 赛事` / `全球积分榜` / `World Warrior 赛区`），页面按首次出现的顺序分组显示，没有 `group` 时不分组 |
 | `log` | 数组 `{date, text}`，最新在最前，最多 30 条；页面只显示最近 3 条，其余折叠 |
 | `roadmap` | 下一次角色追加与版本调整，见下 |
 

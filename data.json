@@ -1,9 +1,9 @@
 {
  "status": {
-  "brief": "Tifa 上线日确定为 2027-01-26（12/10 The Game Awards 公布）。本周暂无大型赛事；SFL JAPAN 季后赛按预估 1/10–11，下一个大赛是 3/10–14 Capcom Cup 13 / SFL 世界赛（东京两国国技馆）。",
+  "brief": "本周无大型赛事。SFL JAPAN 常规赛应已打完，季后赛按预估 1/10–11（日本时间）；Tifa 1/26 上线；下一个大赛是 3/10–14 Capcom Cup 13 / SFL 世界赛（东京两国国技馆）。",
   "ccNote": "48 人已全部确定（Capcom Cup 2026 不设 LCQ）：Capcom Cup 12 冠军 1 + SFL 世界锦标赛 2025 冠军队 4 + EWC 2026 冠军 1、8 场 Premier 各 1、全球积分榜 8、World Warrior 25 个赛区 26（日本为超级赛区占 2 席）。名单以 Liquipedia 整理为准，正式分组抽签以官方公布为准。",
   "ewc": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "edition": "EWC 2027",
    "emptyNote": "还没有选手获得 EWC 2027 名额。CPT 2027 赛季规则和 Road to EWC 预选赛公布后，名额会在这里逐一列出。",
    "facts": [
@@ -89,8 +89,12 @@
    ],
    "slotsTotal": null
   },
-  "lastUpdated": "2026-12-17 08:55",
+  "lastUpdated": "2026-12-21 09:10",
   "log": [
+   {
+    "date": "2026-12-21",
+    "text": "无重大变化，已核对 SFL JAPAN（S/F 第 10 节结果与最终积分仍未检到，官方站无法访问）、EWC 2027（SF6 确认回归，日期仍未公布，仅 CS2 为 7/20–8/1）、Tifa（1/26 不变）。另有日文媒体报道 12/17 有含全角色调整的更新，仅单一来源，未写入 roadmap；Capcom Cup 13 名额仍 48/48（本次未重读 Liquipedia）。"
+   },
    {
     "date": "2026-12-17",
     "text": "Tifa 上线日确定为 2027-01-26（Year 4 第 3 位角色，12/10 The Game Awards 公布，附首段实机演示），roadmap 已更新。其余无重大变化：已核对 SFL JAPAN（S/F 第 10 节结果仍未检到，官方站无法访问）、EWC 2027（SF6 日期仍未公布）、平衡调整（无官方日期）；Capcom Cup 13 名额仍 48/48。"
@@ -206,10 +210,6 @@
    {
     "date": "2026-09-28",
     "text": "更新频率改为每周一、周四早上 08:50；Capcom Cup 13 期间（3/10–14）每晚加更一次。"
-   },
-   {
-    "date": "2026-09-28",
-    "text": "未开赛项目加上日本观赛时间：EVO France SF6 决赛预估为 10/12（一）凌晨 1 点左右；Capcom Cup 13 分日赛程。"
    }
   ],
   "qualified": [
@@ -465,7 +465,7 @@
     "name": "Tifa",
     "note": "Year 4 第 3 位角色，12/10 The Game Awards 公布上线日 2027-01-26（日本时间以官方为准）；Arjun 已于 10/13 上线"
    },
-   "checked": "2026-12-17"
+   "checked": "2026-12-21"
   },
   "totalSlots": 48
  },
@@ -711,7 +711,7 @@
    "kind": "team",
    "link": "https://sf.esports.capcom.com/sfl/",
    "name": "Street Fighter League JAPAN 2026",
-   "note": "12 队分 Division S / F 两组各 6 队，每组 10 节常规赛。S 组第 6 节（10/30）后 KADOKAWA FAV gaming 保持积分首位（30-10 胜 FUKUSHIMA IBUSHIGIN），ZETA DIVISION Geekly 30-20 胜 Crazy Raccoon，Saishunkan Sol 熊本 30-20 胜广岛 TEAM iXA；F 组第 3 节（10/6）后 RIDDLE ORDER 单独第一，Good 8 Squad 紧随其后，第 4–7 节结果待核；S 组第 7、8 节结果待核；S 第 9 节（12/1）、F 第 8 节（11/27）结果待核；F 第 9 节（12/4）结果待核；下一节 Division S 第 10 节 12/8、F 第 10 节 12/11。",
+   "note": "12 队分 Division S / F 两组各 6 队，每组 10 节常规赛。S 组第 6 节（10/30）后 KADOKAWA FAV gaming 保持积分首位（30-10 胜 FUKUSHIMA IBUSHIGIN），ZETA DIVISION Geekly 30-20 胜 Crazy Raccoon，Saishunkan Sol 熊本 30-20 胜广岛 TEAM iXA；F 组第 3 节（10/6）后 RIDDLE ORDER 单独第一，Good 8 Squad 紧随其后，第 4–7 节结果待核；S 组第 7、8 节结果待核；S 第 9 节（12/1）、F 第 8 节（11/27）结果待核；F 第 9 节（12/4）结果待核；S 第 10 节（12/8）、F 第 10 节（12/11）常规赛已按日程结束，结果与最终积分待核；下一步为季后赛（预估 1/10–11）。",
    "preview": "各组前三进季后赛，两组第一在总决赛对决；日本冠军队晋级 2027 年 3 月 SFL 世界锦标赛",
    "series": true,
    "stages": [
@@ -836,12 +836,9 @@
    "watch": [
     {
      "key": true,
-     "what": "Division S 第 10 节",
-     "when": "12/8（二）18:40 起"
-    },
-    {
-     "what": "Division F 第 10 节",
-     "when": "12/11（五）18:40 起"
+     "tentative": true,
+     "what": "SFL JAPAN 季后赛",
+     "when": "1/10（日）–1/11（一·祝）"
     },
     {
      "what": "总决赛 · 东京 Big Sight",

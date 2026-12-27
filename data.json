@@ -1,9 +1,9 @@
 {
  "status": {
-  "brief": "本周无大型赛事，无需熬夜；下一个大赛是 3/10–14 Capcom Cup 13 / SFL 世界赛（东京两国国技馆）。Tifa 1/26 上线，SFL JAPAN 季后赛按预估 1/10–11。",
+  "brief": "本周无大型赛事，无需熬夜；SFL JAPAN 季后赛 1/10（日）–1/11（一·祝）在日本举行，Tifa 1/26 上线；下一个大赛是 3/10–14 Capcom Cup 13 / SFL 世界赛（东京两国国技馆）。",
   "ccNote": "48 人已全部确定（Capcom Cup 2026 不设 LCQ）：Capcom Cup 12 冠军 1 + SFL 世界锦标赛 2025 冠军队 4 + EWC 2026 冠军 1、8 场 Premier 各 1、全球积分榜 8、World Warrior 25 个赛区 26（日本为超级赛区占 2 席）。名单以 Liquipedia 整理为准，正式分组抽签以官方公布为准。",
   "ewc": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-28",
    "edition": "EWC 2027",
    "emptyNote": "还没有选手获得 EWC 2027 名额。CPT 2027 赛季规则和 Road to EWC 预选赛公布后，名额会在这里逐一列出。",
    "facts": [
@@ -89,8 +89,12 @@
    ],
    "slotsTotal": null
   },
-  "lastUpdated": "2026-12-24 08:55",
+  "lastUpdated": "2026-12-28 09:10",
   "log": [
+   {
+    "date": "2026-12-28",
+    "text": "SFL JAPAN Division F 第 10 节（12/11）：RIDDLE ORDER 拿到最后一个季后赛名额，季后赛日期 1/10–11 已见于官方战报，已去掉预估标记；S 第 10 节结果与最终积分仍未检到。12/17 全角色平衡调整现有多家媒体报道，已写入 roadmap 并标为已实装，下次调整仍无日期。Tifa（1/26）、EWC 2027（SF6 回归，日期与名额规则仍未公布）无变化；Liquipedia 在本环境无法访问，Capcom Cup 13 名额仍按 48/48。"
+   },
    {
     "date": "2026-12-24",
     "text": "无重大变化，已核对 SFL JAPAN（S/F 第 10 节结果与最终积分仍未检到）、EWC 2027（SF6 确认回归，日期与 CPT 2027 规则仍未公布）、Tifa（1/26 不变）；12/17 全角色调整仅日文媒体单一来源，仍无官方日期，未写入 roadmap。Liquipedia 在本环境无法访问，Capcom Cup 13 名额仍按 48/48。"
@@ -202,14 +206,6 @@
    {
     "date": "2026-10-05",
     "text": "World Warrior 区域决赛开打：Asia South 赛区冠军 BD|Si Anik 锁定 Capcom Cup 13 名额；其余 24 个赛区决赛时间表公布，10/17 起分批进行，日本赛区 12/13 收官。已核对 EVO France、SFL EMEAA/Americas 赛程与名额，暂无变化。"
-   },
-   {
-    "date": "2026-09-30",
-    "text": "确认 EVO 2026 亚军 Shigematsu 顺延获得 Capcom Cup 13 名额（冠军 MenaRD 已持资格）；EVO France 2026 报名截止，SF6 最终 1,071 人仍列全项目第一；新增 SFL EMEAA（10/24 伦敦）/ Americas（11/8 帕萨迪纳）赛区季后赛及观赛时间。"
-   },
-   {
-    "date": "2026-09-28",
-    "text": "顶部新增「下一位追加角色 / 下次版本调整」：Arjun 将于 10/13 上线；下次平衡调整官方尚未公布日期，暂不显示。"
    }
   ],
   "qualified": [
@@ -457,7 +453,7 @@
   "roadmap": {
    "balance": {
     "date": null,
-    "note": "官方尚未公布下次平衡调整日期（上次为 8/3 随 Yasmine 上线的全角色调整）"
+    "note": "12/17 已实装全角色调整（Drive Impact、Perfect Parry、Drive Reversal 等）；官方尚未公布下次调整日期"
    },
    "character": {
     "date": "2027-01-26",
@@ -465,7 +461,7 @@
     "name": "Tifa",
     "note": "Year 4 第 3 位角色，12/10 The Game Awards 公布上线日 2027-01-26（日本时间以官方为准）；Arjun 已于 10/13 上线"
    },
-   "checked": "2026-12-24"
+   "checked": "2026-12-28"
   },
   "totalSlots": 48
  },
@@ -711,7 +707,7 @@
    "kind": "team",
    "link": "https://sf.esports.capcom.com/sfl/",
    "name": "Street Fighter League JAPAN 2026",
-   "note": "12 队分 Division S / F 两组各 6 队，每组 10 节常规赛。S 组第 6 节（10/30）后 KADOKAWA FAV gaming 保持积分首位（30-10 胜 FUKUSHIMA IBUSHIGIN），ZETA DIVISION Geekly 30-20 胜 Crazy Raccoon，Saishunkan Sol 熊本 30-20 胜广岛 TEAM iXA；F 组第 3 节（10/6）后 RIDDLE ORDER 单独第一，Good 8 Squad 紧随其后，第 4–7 节结果待核；S 组第 7、8 节结果待核；S 第 9 节（12/1）、F 第 8 节（11/27）结果待核；F 第 9 节（12/4）结果待核；S 第 10 节（12/8）、F 第 10 节（12/11）常规赛已按日程结束，结果与最终积分待核；下一步为季后赛（预估 1/10–11）。",
+   "note": "12 队分 Division S / F 两组各 6 队，每组 10 节常规赛。S 组第 6 节（10/30）后 KADOKAWA FAV gaming 保持积分首位，ZETA DIVISION Geekly、Saishunkan Sol 熊本等紧随其后；F 组第 3 节（10/6）后 RIDDLE ORDER 单独第一，Good 8 Squad 紧随其后。F 组第 10 节（12/11）常规赛已结束：Good 8 Squad 等已提前锁定季后赛席位，RIDDLE ORDER 拿到最后一个季后赛名额（来源：Capcom 官方战报 PR TIMES）；S 组第 10 节（12/8）结果与两组最终积分待核。下一步为季后赛 1/10–11。",
    "preview": "各组前三进季后赛，两组第一在总决赛对决；日本冠军队晋级 2027 年 3 月 SFL 世界锦标赛",
    "series": true,
    "stages": [
@@ -817,13 +813,11 @@
     },
     {
      "date": "2027-01-10",
-     "name": "季后赛 Day 1",
-     "tentative": true
+     "name": "季后赛 Day 1"
     },
     {
      "date": "2027-01-11",
-     "name": "季后赛 Day 2",
-     "tentative": true
+     "name": "季后赛 Day 2"
     },
     {
      "date": "2027-02-23",
@@ -836,7 +830,6 @@
    "watch": [
     {
      "key": true,
-     "tentative": true,
      "what": "SFL JAPAN 季后赛",
      "when": "1/10（日）–1/11（一·祝）"
     },
@@ -845,7 +838,7 @@
      "when": "2/23（二·祝）"
     }
    ],
-   "watchNote": "比赛在日本，时间即日本时间；常规赛直播 18:40 开始（先有赛前节目）。季后赛 1/10–11 为赛事站整理的日期，官方确认前按预估显示。"
+   "watchNote": "比赛在日本，时间即日本时间；常规赛直播 18:40 开始（先有赛前节目）。季后赛 1/10–11 已见于 Capcom 官方战报，具体开赛时刻待公布。"
   },
   "sfl-playoffs-2026": {
    "city": "英国伦敦 / 美国帕萨迪纳",
